@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A M    T E A M</title>
+    <style>
+        /* إعدادات وتنسيقات الألوان الخاصة بالمتجر */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212; /* خلفية داكنة وفخمة */
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            direction: ltr;
+        }
+
+        /* شريط العنوان العلوي (الهيدر) */
+        header {
+            background-color: #1a1a1a;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid #bc13fe; /* خط بنفسجي كرتوني مشبع أسفل الهيدر */
+        }
+
+        header h1 {
+            margin: 0;
+            color: #bc13fe; /* لوجو المتجر باللون البنفسجي المشبع */
+            font-size: 1.8rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(188, 19, 254, 0.6); /* تأثير إضاءة خفيف كرتوني */
+        }
+
+        .container {
+            padding: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            color: #bc13fe; /* عنوان القسم باللون البنفسجي */
+            margin-bottom: 20px;
+            border-left: 4px solid #bc13fe;
+            padding-left: 10px;
+        }
+
+        /* كروت عرض المنتجات والسيرفرات */
+        .product-card {
+            background-color: #1e1e1e;
+            border: 1px solid #333;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        /* شارة المنتجات الساخنة أو المطلوبة */
+        .badge-hot {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: #ff3333;
+            color: white;
+            padding: 4px 10px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            border-radius: 20px;
+            text-transform: uppercase;
+            z-index: 10;
+        }
+
+        .product-title {
+            font-size: 1.2rem;
+            margin-top: 5px;
+            color: #ffffff;
+            font-weight: bold;
+            padding-right: 60px; /* مساحة لعدم التداخل مع الشارة */
+        }
+
+        .product-features {
+            color: #aaaaaa;
+            font-size: 0.9rem;
+            margin: 15px 0;
+            line-height: 1.5;
+        }
+
+        /* تنسيق زر الشراء الفردي ليملأ العرض بالكامل */
+        .btn-group {
+            display: flex;
+            width: 100%;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        .btn-buy {
+            background-color: #222222;
+            color: #bc13fe; /* نص الزر باللون البنفسجي */
+            border: 2px solid #bc13fe; /* إطار بنفسجي كرتوني سميك قليلاً */
+        }
+
+        .btn-buy:hover {
+            background-color: #bc13fe; /* عند تمرير الماوس يمتلئ باللون البنفسجي */
+            color: #121212;
+            box-shadow: 0 0 15px rgba(188, 19, 254, 0.5);
+        }
+
+        /* تنسيق قسم الأزرار السفلية الجديدة بنفس نمط الأزرار الأصلية */
+        .footer-navigation {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #333;
+            display: flex;
+            gap: 15px; /* مسافة بين الزرين */
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- هيدر الموقع الرئيسي بالاسم الجديد الخاص بك -->
+    <header>
+        <h1>A M             T E A M</h1>
+    </header>
+
+    <div class="container">
+        
+        <div class="section-title">Premium Products</div>
+
+        <!-- كرت المنتج الأول (DRIP CLIENT NON ROOT) -->
+        <div class="product-card">
+            <span class="badge-hot">HOT</span>
+            <div class="product-title">✦ DRIP CLIENT NON ROOT ✦</div>
+            <div class="product-features">
+                • 100% Anti Ban <br>
+                • Non-Root Devices <br>
+                • Secure and Stable
+            </div>
+            <div class="btn-group">
+                <a href="whatsapp://send?phone=201090439803&text=DRIPCLIENT%20NON%20ROOT%20PRICE" class="btn btn-buy">SELL</a>
+            </div>
+        </div>
+
+        <!-- كرت المنتج الثاني (DRIP CLIENT ROOT DEVICES) -->
+        <div class="product-card">
+            <span class="badge-hot">HOT</span>
+            <div class="product-title">✦ DRIP CLIENT ROOT DEVICES ✦</div> 
+            <div class="product-features">
+                • 100% Anti Ban <br>
+                • Root Devices <br>
+                • Secure and Stable
+            </div>
+            <div class="btn-group">
+                <a href="whatsapp://send?phone=201090439803&text=I%20WANT%20DRIP%20CLIENT%20ROOT" class="btn btn-buy">SELL</a>
+            </div>
+        </div>
+
+        <!-- كرت المنتج الثالث (TM MODE NON ROOTED DEVICE) -->
+        <div class="product-card">
+            <span class="badge-hot">HOT</span>
+            <div class="product-title">✦ TM MODE NON ROOTED DEVICE ✦</div> 
+            <div class="product-features">
+                • 100% Anti Ban <br>
+                • Non-Root Devices <br>
+                • Secure and Stable
+            </div>
+            <div class="btn-group">
+                <a href="whatsapp://send?phone=201090439803&text=TM%20MODE%20PRICES" class="btn btn-buy">SELL</a>
+            </div>
+        </div>
+
+        <!-- كرت المنتج الرابع (BR MODE ROOT DEVICES) -->
+        <div class="product-card">
+            <span class="badge-hot">HOT</span>
+            <div class="product-title">✦ BR MODE ROOT DEVICES ✦</div> 
+            <div class="product-features">
+                • 100% Anti Ban <br>
+                • Root Devices <br>
+                • Secure and Stable
+            </div>
+            <div class="btn-group">
+                <a href="whatsapp://send?phone=201090439803&text=BD%20MODE%20PRICES" class="btn btn-buy">SELL</a>
+            </div>
+        </div>
+
+        <!-- كرت المنتج الخامس (HG NON ROOT DEVICES) -->
+        <div class="product-card">
+            <span class="badge-hot">HOT</span>
+            <div class="product-title">✦ HG NON ROOT DEVICES ✦</div> 
+            <div class="product-features">
+                • 100% Anti Ban <br>
+                • Non-Root Devices <br>
+                • Secure and Stable
+            </div>
+            <div class="btn-group">
+                <a href="whatsapp://send?phone=201090439803&text=HG%20PRICES" class="btn btn-buy">SELL</a>
+            </div>
+        </div>
+
+        <!-- كرت المنتج السادس (PATO TEAM NON ROOT DEVICES) -->
+        <div class="product-card">
+            <span class="badge-hot">HOT</span>
+            <div class="product-title">✦ PATO TEAM NON ROOT DEVICES ✦</div> 
+            <div class="product-features">
+                • 100% Anti Ban <br>
+                • Non-Root Devices <br>
+                • Secure and Stable
+            </div>
+            <div class="btn-group">
+                <a href="whatsapp://send?phone=201090439803&text=PATO%20TEAM%20PRICES" class="btn btn-buy">SELL</a>
+            </div>
+        </div>
+
+        <!-- كرت المنتج السابع (PRIME HOOK NON ROOT DEVICES) -->
+        <div class="product-card">
+            <span class="badge-hot">HOT</span>
+            <div class="product-title">✦ PRIME HOOK NON ROOT DEVICES ✦</div> 
+            <div class="product-features">
+                • 100% Anti Ban <br>
+                • Non-Root Devices <br>
+                • Secure and Stable
+            </div>
+            <div class="btn-group">
+                <a href="whatsapp://send?phone=201090439803&text=PRIME%20HOOK%20PRICES" class="btn btn-buy">SELL</a>
+            </div>
+        </div>
+
+        <!-- كرت المنتج الثامن (BR MODE FOR PC) -->
+        <div class="product-card">
+            <span class="badge-hot">HOT</span>
+            <div class="product-title">✦ BR MODE FOR PC ✦</div> 
+            <div class="product-features">
+                • 100% Anti Ban <br>
+                • Supported for PC <br>
+                • Secure and Stable
+            </div>
+            <div class="btn-group">
+                <a href="whatsapp://send?phone=201090439803&text=BR%20MODE%20PC%20PRICE" class="btn btn-buy">SELL</a>
+            </div>
+        </div>
+
+        <!-- كرت المنتج التاسع (PROXY NON ROOT DEVICES) -->
+        <div class="product-card">
+            <span class="badge-hot">HOT</span>
+            <div class="product-title">✦ PROXY NON ROOT DEVICES ✦</div> 
+            <div class="product-features">
+                • 100% Anti Ban <br>
+                • Non-Root Devices <br>
+                • Secure and Stable
+            </div>
+            <div class="btn-group">
+                <a href="whatsapp://send?phone=201090439803&text=ALL%20PROXY'S" class="btn btn-buy">SELL</a>
+            </div>
+        </div>
+
+        <!-- القسم السفلي الجديد بنفس ستايل كودك الأصلي تماماً -->
+        <div class="footer-navigation">
+            <a href="whatsapp://send?phone=201090439803" class="btn btn-buy" style="border-radius: 50px;">Supported</a>
+            <a href="https://chat.whatsapp.com/DrZMcpWW6KxFWQudCaRHQL?s=cl&p=a&mlu=0" class="btn btn-buy" style="border-radius: 50px;">Channel</a>
+        </div>
+
+    </div>
+</body>
+</html>
